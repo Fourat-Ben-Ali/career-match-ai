@@ -1,0 +1,6 @@
+[submodule "career-match-ai-backend"]
+	path = career-match-ai-backend
+	url = https://github.com/Fourat-Ben-Ali/career-match-ai-backend/
+[submodule "career-match-ai-frontend"]
+	path = career-match-ai-frontend
+	url = https://github.com/Fourat-Ben-Ali/career-match-ai-frontend
